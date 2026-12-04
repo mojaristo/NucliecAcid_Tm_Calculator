@@ -1,0 +1,3 @@
+matplotlib
+biopython   # validation only
+primer3-py  # validation only (optional)
