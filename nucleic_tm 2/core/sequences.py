@@ -1,6 +1,6 @@
 """Tools for checking and describing DNA and RNA sequences."""
 
-from tmcalc.errors import InvalidSequenceError
+from core.errors import InvalidSequenceError
 
 DNA = "DNA"
 RNA = "RNA"

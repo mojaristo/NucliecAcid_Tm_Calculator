@@ -6,7 +6,7 @@ cal/(mol*K).
 
 from dataclasses import dataclass
 
-from tmcalc.errors import InvalidConditionsError
+from core.errors import InvalidConditionsError
 
 
 @dataclass(frozen=True)

@@ -10,7 +10,7 @@ Source: SantaLucia J Jr. (1998) PNAS 95:1460-1465, Table 1.
 
 import math
 
-from tmcalc.sequences import reverse_complement
+from core.sequences import reverse_complement
 
 # The 10 unique stacks without repeating it complement
 UNIQUE_STACKS = {

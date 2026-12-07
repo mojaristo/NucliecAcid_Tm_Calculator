@@ -2,9 +2,9 @@
 
 import math
 
-from tmcalc import nn_params
-from tmcalc.models import Conditions, PairResult, PrimerResult
-from tmcalc.sequences import clean_sequence, gc_content, is_self_complementary
+from core import nn_params
+from core.models import Conditions, PairResult, PrimerResult
+from core.sequences import clean_sequence, gc_content, is_self_complementary
 
 R = 1.987             # gas constant, cal/(mol*K)
 KELVIN = 273.15       # 0 degrees C written in kelvin
