@@ -50,7 +50,7 @@ def clean_sequence(text, kind="DNA"):
 
 
 def gc_content(seq):
-    """Return the percent of letters that are G or C (0 to 100)."""
+    """Returns the percent of letters that are G or C (0 to 100)."""
     seq = seq.upper()
     if len(seq) == 0:
         raise InvalidSequenceError("The sequence is empty.")
@@ -64,7 +64,7 @@ def gc_content(seq):
 
 
 def complement(seq, kind="DNA"):
-    """Return the partner letter for every letter (A-T, G-C)."""
+    """Returns the partner letter for every letter (A-T, G-C)."""
     pairs = get_pairs(kind)
     result = ""
     for letter in seq.upper():
@@ -73,7 +73,7 @@ def complement(seq, kind="DNA"):
 
 
 def reverse_complement(seq, kind="DNA"):
-    """Return the partner strand, read in its own 5' to 3' direction."""
+    """Returns the partner strand, read in its own 5' to 3' direction."""
     comp = complement(seq, kind)
     backwards = ""
     for letter in comp:
@@ -82,5 +82,5 @@ def reverse_complement(seq, kind="DNA"):
 
 
 def is_self_complementary(seq, kind="DNA"):
-    """Return True if the sequence is the same as its reverse complement."""
+    """Returns True if the sequence is the same as its reverse complement."""
     return seq.upper() == reverse_complement(seq, kind)
