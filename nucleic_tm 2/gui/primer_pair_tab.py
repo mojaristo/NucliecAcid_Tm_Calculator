@@ -2,7 +2,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 from core.api import primer_pair, melting_curve
-from core.sequence import clean_sequence
+from core.sequences import clean_sequence
 from gui.base_tab import BaseTab
 
 
