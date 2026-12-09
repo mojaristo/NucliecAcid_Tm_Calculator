@@ -60,12 +60,4 @@ class PairResult:
     annealing_temp: float  # suggested annealing temperature, degrees C
 
 
-@dataclass(frozen=True)
-class HairpinResult:
-    """Everything we calculate for an RNA hairpin."""
 
-    sequence: str  # the cleaned RNA sequence
-    tm: float      # melting temperature, degrees C
-    dH: float      # enthalpy change, kcal/mol
-    dS: float      # entropy change, cal/(mol*K)
-    dG: float      # free energy change at 37 C, kcal/mol
