@@ -38,7 +38,7 @@ gui/                 Tkinter interface
   checks.py            primer warnings
   io_utils.py          CSV export
 tests/                 checks that run without Tkinter
-validate/              checks that run without Tkinter
+validate/              compares our computation with known tools
 ```
 ## What it does
  
