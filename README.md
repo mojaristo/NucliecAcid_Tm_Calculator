@@ -37,7 +37,8 @@ gui/                 Tkinter interface
   plots.py             matplotlib plot embedded in Tk
   checks.py            primer warnings
   io_utils.py          CSV export
-tests/test_logic.py  checks that run without Tkinter
+tests/                 checks that run without Tkinter
+validate/              checks that run without Tkinter
 ```
 ## What it does
  
@@ -45,7 +46,7 @@ tests/test_logic.py  checks that run without Tkinter
 |---|---|---|
 | **Primer Pair** | forward and reverse primer (5'→3') + conditions | length, GC%, Tm, ΔH, ΔS, ΔG37 for each primer; ΔTm; suggested annealing temperature; warnings; melting curves |
 | **Single Primer** | one DNA sequence + conditions | same values and curve for one sequence |
-| **RNA Hairpin** | not implemented yet | placeholder tab (the engine has no hairpin function or RNA parameters yet) |
+
  
 ## Summary of Method 
 Units: temperature in °C, ΔH and ΔG in kcal/mol, ΔS in cal/(mol·K).
