@@ -58,10 +58,10 @@ def main():
             diff = ours - theirs
             if abs(diff) > biggest:
                 biggest = abs(diff)
-            print(f"{seq:<32}{ours:>8.2f}{theirs:>11.2f}{diff:>8.2f}")
+            print(f"{seq:<32}{ours:>8.5f}{theirs:>11.2f}{diff:>8.5f}")
 
     print()
-    print(f"Largest difference: {biggest:.2f} C")
+    print(f"Largest difference: {biggest:.5f} C")
 
 
 if __name__ == "__main__":
