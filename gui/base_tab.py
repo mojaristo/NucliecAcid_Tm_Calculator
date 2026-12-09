@@ -2,9 +2,9 @@
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox
 
-from core.errors import TmCalcError
-from core.models import Conditions
-from core.thermo import ThermoEngine
+from tmcalc.errors import TmCalcError
+from tmcalc.models import Conditions
+from tmcalc.thermo import ThermoEngine
 
 from gui.io_utils import export_csv
 from gui.plots import MeltingPlot
