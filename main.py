@@ -1,5 +1,5 @@
 """Entry point: python main.py"""
-from gui.app import App
+from gui import App
 
 
 if __name__ == "__main__":
