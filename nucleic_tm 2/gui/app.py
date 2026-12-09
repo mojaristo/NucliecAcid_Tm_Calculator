@@ -3,7 +3,7 @@ from tkinter import ttk
 
 from gui.primer_pair_tab import PrimerPairTab
 from gui.single_tab import SinglePrimerTab
-from gui.hairpin_tab import HairpinTab
+#from gui.hairpin_tab import HairpinTab
 
 
 class App(tk.Tk):
@@ -17,4 +17,4 @@ class App(tk.Tk):
         nb.pack(fill="both", expand=True)
         nb.add(PrimerPairTab(nb, self.status.set), text="Primer Pair")
         nb.add(SinglePrimerTab(nb, self.status.set), text="Single Primer")
-        nb.add(HairpinTab(nb, self.status.set), text="RNA Hairpin")
+
