@@ -20,7 +20,7 @@ Install the one dependency and start the app:
 pip install -r requirements.txt
 python main.py
 ```
-**Run the tests (no window needed):** `python -m tests.test_logic`
+**Run the tests (no window needed):** `python -m tests`
 
 ## Project structure
  
@@ -33,12 +33,12 @@ tmcalc/              thermodynamics engine (no GUI code)
   models.py            Conditions, PrimerResult, PairResult, HairpinResult
   errors.py            error classes shown to the user
 gui/                 Tkinter interface
-  app.py, base_tab.py, primer_pair_tab.py, single_tab.py, hairpin_tab.py
+  app.py, base_tab.py, primer_pair_tab.py, single_tab.py
   plots.py             matplotlib plot embedded in Tk
   checks.py            primer warnings
   io_utils.py          CSV export
 tests/                 checks that run without Tkinter
-validate/              compares our computation with known tools
+validate/              compares our computation with known tools (biopython)
 ```
 ## What it does
  
